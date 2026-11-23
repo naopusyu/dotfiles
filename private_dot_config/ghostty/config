@@ -1,0 +1,36 @@
+# Font
+font-size = 12
+font-feature = -dlig,-liga,-calt
+font-thicken = true
+
+# macOS
+macos-option-as-alt = true
+
+# Choco Mint Garden
+background = #172D29
+foreground = #D8EDE4
+
+cursor-color = #8EDBC2
+cursor-text = #172D29
+
+selection-background = #345B4E
+selection-foreground = #E8FFF5
+
+# ANSI Colors
+palette = 0=#203B34
+palette = 1=#C98F80
+palette = 2=#8EDBC2
+palette = 3=#D8CBAA
+palette = 4=#83B9B0
+palette = 5=#B9A4BE
+palette = 6=#78CDBB
+palette = 7=#D8EDE4
+palette = 8=#58766B
+palette = 9=#E4A294
+palette = 10=#B9EBD8
+palette = 11=#E8DDBB
+palette = 12=#A2D5CD
+palette = 13=#D5BEDB
+palette = 14=#A0E9D5
+palette = 15=#F0FFF8
+

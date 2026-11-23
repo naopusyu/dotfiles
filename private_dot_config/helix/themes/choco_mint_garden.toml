@@ -1,0 +1,98 @@
+
+# Choco Mint Garden
+# Matching Ghostty's custom color palette
+
+# UI
+"ui.background" = { bg = "deep_garden" }
+"ui.text" = "milk_mint"
+
+"ui.cursor" = { fg = "deep_garden", bg = "mint" }
+"ui.cursor.primary" = { fg = "deep_garden", bg = "mint" }
+"ui.cursor.match" = { fg = "deep_garden", bg = "vanilla" }
+
+"ui.selection" = { bg = "forest" }
+"ui.selection.primary" = { bg = "forest" }
+
+"ui.linenr" = { fg = "muted_green" }
+"ui.linenr.selected" = { fg = "mint", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "milk_mint", bg = "forest" }
+"ui.statusline.inactive" = { fg = "muted_green", bg = "deep_garden" }
+
+"ui.popup" = { fg = "milk_mint", bg = "forest" }
+"ui.window" = { fg = "muted_green" }
+"ui.help" = { fg = "milk_mint", bg = "forest" }
+
+"ui.menu" = { fg = "milk_mint", bg = "forest" }
+"ui.menu.selected" = { fg = "deep_garden", bg = "mint", modifiers = ["bold"] }
+
+"ui.virtual" = "muted_green"
+"ui.virtual.indent-guide" = "muted_green"
+"ui.virtual.inlay-hint" = "muted_green"
+
+"ui.highlight" = { bg = "forest" }
+"ui.cursorline.primary" = { bg = "#203B34" }
+
+# Syntax highlighting
+"attribute" = "vanilla"
+"comment" = { fg = "muted_green", modifiers = ["italic"] }
+
+"constant" = "vanilla"
+"constant.builtin" = "mint"
+"constant.numeric" = "vanilla"
+"constant.character" = "cream_mint"
+"constant.character.escape" = "strawberry"
+
+"constructor" = "cream_mint"
+
+"function" = "mint"
+"function.builtin" = "cream_mint"
+"function.method" = "mint"
+"function.macro" = "vanilla"
+
+"keyword" = { fg = "mint", modifiers = ["bold"] }
+"keyword.control" = "cream_mint"
+"keyword.directive" = "vanilla"
+
+"label" = "vanilla"
+"namespace" = "cream_mint"
+"operator" = "cream_mint"
+
+"punctuation" = "milk_mint"
+"punctuation.delimiter" = "muted_green"
+"punctuation.bracket" = "mint"
+
+"string" = "cream_mint"
+"string.special" = "mint"
+
+"tag" = "mint"
+"type" = "cream_mint"
+"type.builtin" = "mint"
+
+"variable" = "milk_mint"
+"variable.builtin" = "mint"
+"variable.parameter" = "vanilla"
+"variable.other.member" = "cream_mint"
+
+# Diagnostics
+"diagnostic.error" = { underline = { color = "strawberry", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "vanilla", style = "curl" } }
+"diagnostic.info" = { underline = { color = "mint", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "muted_green", style = "curl" } }
+
+error = "strawberry"
+warning = "vanilla"
+info = "mint"
+hint = "muted_green"
+
+# Palette
+[palette]
+deep_garden = "#172D29"
+forest = "#25483D"
+mint = "#8EDBC2"
+cream_mint = "#B9EBD8"
+vanilla = "#D8CBAA"
+cocoa = "#755345"
+strawberry = "#C98F80"
+milk_mint = "#D8EDE4"
+muted_green = "#58766B"
